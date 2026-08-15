@@ -1,6 +1,7 @@
 {
     "name": "md2latex",
     "version": "0.1",
+    "license": "GPL-2.0-or-later",
     "dependencies": [
 	"catch2"
     ]
